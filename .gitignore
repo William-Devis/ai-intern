@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/*.jsonl
+w2_rag/data/index.npz
+w2_rag/data/index.json
+*.db
+.DS_Store

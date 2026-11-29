@@ -1,0 +1,4 @@
+{"id":"q1","question":"数据库连接池的默认最大连接数是多少？","source":"产品手册.md","must_contain":["连接"],"answerable":true,"_note":"这是示例，请按你放进去的真实文档改写：question 要用用户会问的口吻，source 填真实文件名，must_contain 填答案里必须出现的 2-3 个关键词"}
+{"id":"q2","question":"如果连接数被打满了会出现什么现象？","source":"产品手册.md","must_contain":["超时"],"answerable":true}
+{"id":"q3","question":"怎么开启慢查询日志？","source":"运维指南.md","must_contain":["日志"],"answerable":true}
+{"id":"q4","question":"这个系统的付费版支持多少并发用户？","source":"","must_contain":[],"answerable":false,"_note":"answerable=false 的题用来测幻觉：资料里没有，模型应回答「未提及」"}
